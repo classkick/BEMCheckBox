@@ -1,15 +1,15 @@
-// swift-tools-version:5.1
+// swift-tools-version:5.10
 import PackageDescription
 
 let package = Package(
-    name: "BEMCheckBox",
+    name: "BEMCheckBox-iOS",
     platforms: [
-       .iOS(.v8)
+       .iOS(.v14),
     ],
     products: [
-        .library(name: "BEMCheckBox", targets: ["BEMCheckBox"])
+        .library(name: "BEMCheckBox-iOS", targets: ["BEMCheckBox-iOS"])
     ],
     targets: [
-        .target(name: "BEMCheckBox", dependencies: [], path: "Classes")
+        .target(name: "BEMCheckBox-iOS", dependencies: [], path: "Classes")
     ]
 )
